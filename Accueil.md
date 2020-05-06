@@ -1,1 +1,0 @@
-Bienvenue sur le wiki des prototypes des screens de l'application mobile VAEUP pour Android
